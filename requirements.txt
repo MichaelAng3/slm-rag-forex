@@ -1,0 +1,21 @@
+streamlit>=1.32
+
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+
+# PDF parsing
+PyMuPDF>=1.23
+
+# Text chunking
+langchain-text-splitters>=0.2.0
+
+# Embeddings + (optional) reranker
+sentence-transformers==2.7.0
+transformers==4.41.2
+
+# Torch (CPU) — let pip resolve exact build for your platform
+torch>=2.1
+
+# Vector index
+faiss-cpu>=1.7.4
